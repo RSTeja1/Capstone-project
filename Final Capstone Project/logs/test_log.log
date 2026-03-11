@@ -1,0 +1,33 @@
+2026-03-11 14:21:57,262 - INFO - flight_booking_logger - Travel Booking Test Started 
+2026-03-11 14:21:57,262 - INFO - flight_booking_logger - Entering flight search details
+2026-03-11 14:22:04,022 - INFO - flight_booking_logger - Departure city selected
+2026-03-11 14:22:05,808 - INFO - flight_booking_logger - Arrival city selected
+2026-03-11 14:22:15,056 - INFO - flight_booking_logger - Travel Booking Test Started 
+2026-03-11 14:22:15,056 - INFO - flight_booking_logger - Entering flight search details
+2026-03-11 14:22:16,821 - INFO - flight_booking_logger - Travel Booking Test Started 
+2026-03-11 14:22:16,822 - INFO - flight_booking_logger - Entering flight search details
+2026-03-11 14:22:18,604 - INFO - flight_booking_logger - Departure city selected
+2026-03-11 14:22:20,460 - INFO - flight_booking_logger - Arrival city selected
+2026-03-11 14:22:20,681 - INFO - flight_booking_logger - Departure city selected
+2026-03-11 14:22:21,475 - INFO - flight_booking_logger - Applying flight filters
+2026-03-11 14:22:22,189 - INFO - flight_booking_logger - Arrival city selected
+2026-03-11 14:22:24,737 - INFO - flight_booking_logger - Selecting flight
+2026-03-11 14:22:27,877 - INFO - flight_booking_logger - Entering passenger details
+2026-03-11 14:22:37,531 - INFO - flight_booking_logger - Selecting payment method
+2026-03-11 14:22:39,130 - INFO - flight_booking_logger - Applying flight filters
+2026-03-11 14:22:41,407 - INFO - flight_booking_logger - Applying flight filters
+2026-03-11 14:22:41,675 - INFO - flight_booking_logger - Selecting flight
+2026-03-11 14:22:44,087 - INFO - flight_booking_logger - Selecting flight
+2026-03-11 14:22:44,818 - INFO - flight_booking_logger - Downloading invoice
+2026-03-11 14:22:44,850 - INFO - flight_booking_logger - Entering passenger details
+2026-03-11 14:22:47,196 - INFO - flight_booking_logger - Entering passenger details
+2026-03-11 14:22:53,552 - INFO - flight_booking_logger - Selecting payment method
+2026-03-11 14:22:53,679 - INFO - flight_booking_logger - Invoice downloaded successfully
+2026-03-11 14:22:53,679 - INFO - flight_booking_logger - Test Completed Successfully 
+2026-03-11 14:23:00,887 - INFO - flight_booking_logger - Downloading invoice
+2026-03-11 14:23:02,230 - INFO - flight_booking_logger - Selecting payment method
+2026-03-11 14:23:09,480 - INFO - flight_booking_logger - Downloading invoice
+2026-03-11 14:23:10,263 - INFO - flight_booking_logger - Invoice downloaded successfully
+2026-03-11 14:23:10,264 - INFO - flight_booking_logger - Test Completed Successfully 
+2026-03-11 14:23:19,047 - INFO - flight_booking_logger - Invoice downloaded successfully
+2026-03-11 14:23:19,048 - INFO - flight_booking_logger - Test Completed Successfully 
